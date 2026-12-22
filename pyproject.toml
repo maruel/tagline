@@ -2,7 +2,7 @@
 [project]
 name = "agents-file-index"
 version = "0.1.0"
-description = "Maintains generated file indexes in AGENTS.md files."
+description = "Maintains generated AGENTS_INDEX.md file indexes for coding agents."
 requires-python = ">=3.10"
 
 [tool.ruff]
